@@ -1,5 +1,7 @@
 # 🏴‍☠️ Pirate Token Odds Tool
 
+**English** · [Русский](README.ru.md)
+
 ![C#](https://img.shields.io/badge/C%23-.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white) ![Fortnite](https://img.shields.io/badge/Fortnite-replays-313131?style=flat-square&logo=epicgames&logoColor=white) ![WebView2](https://img.shields.io/badge/WebView2-UI-0A7CFF?style=flat-square&logo=microsoftedge&logoColor=white) [![Release](https://img.shields.io/github/v/release/Ren0X1/Pirate-Token-Odds-Tool?style=flat-square&label=release&color=5AFF96)](https://github.com/Ren0X1/Pirate-Token-Odds-Tool/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Ren0X1/Pirate-Token-Odds-Tool/total?style=flat-square&label=downloads&color=5AFF96)](https://github.com/Ren0X1/Pirate-Token-Odds-Tool/releases) [![Build](https://img.shields.io/github/actions/workflow/status/Ren0X1/Pirate-Token-Odds-Tool/build.yml?style=flat-square&label=build&logo=githubactions&logoColor=white)](https://github.com/Ren0X1/Pirate-Token-Odds-Tool/actions/workflows/build.yml) [![License](https://img.shields.io/github/license/Ren0X1/Pirate-Token-Odds-Tool?style=flat-square&color=555)](LICENSE)
 
 > **How close are you to the Pirate Shop Access?** Every chest you open is one more roll of a **1 in 137,500** dice. This counts your chests from Fortnite's replays and shows your real, growing chance — on a fighter-jet HUD right over the game. 🎯
@@ -39,7 +41,7 @@ Each chest keeps the same odds; what grows with every chest is the chance of hav
 | 🏠 **Home** | Your Pirate Shop chance, a 0 → 50 % meter, the next milestone, chests in total, session, last match, treasures, activity |
 | 📊 **Report** | Chests per day, chest types, every treasure hunt chance, your collection, the last matches |
 | 🎯 **Overlay** | Style, position, screen, HUD color, animations, size, opacity and the OBS page |
-| ⚙️ **Settings** | Language, notification area, open with Fortnite, updates, replays folder |
+| ⚙️ **Settings** | Language (English, Español, Français, Русский), notification area, open with Fortnite, updates, replays folder |
 | ❓ **Help** | Data folder, error log, uninstall |
 
 The ❌ close button sends the window **next to the clock** and the tool keeps counting. **Right click** the tray icon → **Close** to stop it.
@@ -105,7 +107,7 @@ Install the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) (Wi
 GitHub Actions builds the exe on every push and attaches it to a release when a `v*` tag is pushed, with [`RELEASE_NOTES.md`](RELEASE_NOTES.md) as the text (also shown in the app after an update).
 
 ```bat
-PirateShopTracker.exe --lang <fr|en|es>             :: language
+PirateShopTracker.exe --lang <fr|en|es|ru>          :: language
 PirateShopTracker.exe --demos <folder>              :: another replays folder
 PirateShopTracker.exe --data <folder>               :: another data folder
 PirateShopTracker.exe --once                        :: analyze the finished replays and quit

@@ -73,7 +73,7 @@ for (var i = 0; i < args.Length; i++)
                 Pirate Shop Tracker
 
                 Options:
-                  --lang <fr|en|es>   language of the tool (French, English or Spanish)
+                  --lang <fr|en|es|ru>   language of the tool (French, English, Spanish or Russian)
                   --demos <folder>    replays folder (default %LOCALAPPDATA%\FortniteGame\Saved\Demos)
                   --data <folder>     data folder (default %APPDATA%\PirateShopTracker)
                   --once              analyze the finished replays, then quit

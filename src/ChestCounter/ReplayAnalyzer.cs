@@ -19,7 +19,7 @@ namespace ChestCounter;
 public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
 {
     /// <summary>Stale = state received with the channel itself (searched before it became relevant to the recorder).</summary>
-    private sealed record SearchEvent(float Time, string ActorKey, string Label, uint? SearcherPawn, bool Destroyed = false, bool Stale = false);
+    private sealed record SearchEvent(float Time, string ActorKey, string Label, uint? SearcherPawn, bool Destroyed = false, bool Stale = false, uint? Actor = null);
     /// <summary>Owner = the container the item was thrown out of (the server makes it the owner of the pickup).</summary>
     private sealed record TossEvent(float Time, string Item, Pt? Loc, uint? Owner);
 
@@ -112,6 +112,9 @@ public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
     private readonly List<SearchEvent> _searches = new();
     /// <summary>When each channel was opened (a container state received right then is "stale").</summary>
     private readonly Dictionary<uint, float> _channelOpenAt = new();
+    /// <summary>Class (archetype) of every actor seen, by actor id: what a pawn that searched a chest was.</summary>
+    private readonly Dictionary<uint, string> _actorLabel = new();
+
     /// <summary>Searched state of each open container channel (false again when it is refilled).</summary>
     private readonly Dictionary<uint, bool> _channelSearched = new();
     /// <summary>Who made the last recorded search of each container key.</summary>
@@ -211,7 +214,7 @@ public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
     private readonly List<GrantEvent> _grants = new();
 
     /// <summary>Bump when the analysis changes so that existing replays are re-analyzed.</summary>
-    public const int CurrentVersion = 16;
+    public const int CurrentVersion = 17;
 
     private static readonly bool ProbeDebug = Environment.GetEnvironmentVariable("CHESTCOUNTER_DEBUG") == "4";
 
@@ -476,6 +479,10 @@ public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
             _channelKey[channelIndex] = $"guid:{channel?.ActorId}";
         }
         _channelLabel[channelIndex] = label;
+        if (channel?.ActorId is uint labelledActor)
+        {
+            _actorLabel[labelledActor] = label;
+        }
         _channelOpenAt[channelIndex] = Now;
         _channelSearched.Remove(channelIndex);
         _lastSearcher.Remove(channelIndex);
@@ -537,7 +544,7 @@ public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
                     {
                         _searched.Add(containerKey);
                         _lastOpener[containerKey] = openedBy;
-                        _searches.Add(new SearchEvent(Now, containerKey, containerLabel, openedBy, Stale: stale));
+                        _searches.Add(new SearchEvent(Now, containerKey, containerLabel, openedBy, Stale: stale, Actor: Channels[channelIndex]?.ActorId));
                     }
                     if (Channels[channelIndex]?.ActorId is uint openedActor)
                     {
@@ -738,6 +745,7 @@ public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
         // A stale search of a stable container is real (old searches seen again were dropped, and the target was right
         // there: dormant ammo box, chest broken...). A stale search of a container without identity is not counted.
         ResolveOrphans();
+        ResolveAnonymousSearches();
         var interactions = _searches
             .Where(s => s.SearcherPawn is uint p && targetPawns.Contains(p) && (!s.Stale || StableKey(s.ActorKey)))
             .OrderBy(s => s.Time)
@@ -1004,6 +1012,16 @@ public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
             }
         }
 
+        if (Environment.GetEnvironmentVariable("CHESTCOUNTER_DEBUG") == "pawns")
+        {
+            var chestSearches = _searches.Where(x => ChestKinds.IsChest(ChestKinds.Classify(x.Label))).ToList();
+            Console.Error.WriteLine($"PAWNS target={string.Join(",", targetPawns.Select(t => _actorLabel.GetValueOrDefault(t, "?")).Distinct())} chestSearches={chestSearches.Count} mine={chests.Count}");
+            foreach (var g in chestSearches.GroupBy(x => x.SearcherPawn is not uint w ? "<no pawn>" : _pawnToPlayerState.ContainsKey(w) ? (targetPawns.Contains(w) ? "TARGET " : "linked ") + _actorLabel.GetValueOrDefault(w, "?") : "UNLINKED " + _actorLabel.GetValueOrDefault(w, "?")))
+            {
+                Console.Error.WriteLine($"PAWNS   {g.Count(),4}  {g.Key}");
+            }
+        }
+
         if (Environment.GetEnvironmentVariable("CHESTCOUNTER_DEBUG") == "1")
         {
             var enemy = _searches.Count(x => x.SearcherPawn is uint w && !targetPawns.Contains(w) && !teammatePawns.ContainsKey(w) && ChestKinds.IsChest(ChestKinds.Classify(x.Label)));
@@ -1116,6 +1134,80 @@ public sealed class ReplayAnalyzer : FortniteReplayReader.ReplayReader
             {
                 _searches.Add(new SearchEvent(orphan.Time, orphan.ActorKey, orphan.Label, nearest, Destroyed: true));
             }
+        }
+    }
+
+    /// <summary>
+    /// Searches recorded without the pawn that made them. The server sets the container's SearchingPawn while it is
+    /// being searched and clears it right after; the replay only keeps what it sees between two of its frames, so at a
+    /// low frame rate (30 FPS or less, stutters) both changes fall between two frames and only "searched" is recorded.
+    /// The opener is then the pawn standing right where the container's loot spilled at that moment (4.5 m at most),
+    /// as for the chests broken without an instigator. Without this, a player at 30 FPS got almost none of their chests.
+    /// </summary>
+    private void ResolveAnonymousSearches()
+    {
+        int noActor = 0, noLoot = 0, noPawn = 0, ok = 0;
+        for (var i = 0; i < _searches.Count; i++)
+        {
+            var search = _searches[i];
+            if (search.SearcherPawn is uint known && known != 0)
+            {
+                continue;
+            }
+            if (search.Actor is not uint actor)
+            {
+                noActor++;
+                continue;
+            }
+            // The loot spilled by that container; failing that, loot spilled at that very moment without an owner (the
+            // replay does not always say which container a pickup came from).
+            var loot = _tosses.Where(x => x.Loc != null && x.Owner == actor && Math.Abs(x.Time - search.Time) <= 2f).Select(x => x.Loc!.Value).ToList();
+            if (loot.Count == 0)
+            {
+                loot = _tosses.Where(x => x.Loc != null && x.Owner is null or 0 && x.Time >= search.Time - 0.3f && x.Time <= search.Time + 1.2f).Select(x => x.Loc!.Value).ToList();
+            }
+            if (loot.Count == 0)
+            {
+                noLoot++;
+                if (Environment.GetEnvironmentVariable("CHESTCOUNTER_DEBUG") == "pawns" && noLoot <= 3)
+                {
+                    var near = _tosses.Where(x => Math.Abs(x.Time - search.Time) <= 2f).Take(4).Select(x => $"{x.Item}@{x.Owner}{(x.Loc == null ? "(noloc)" : "")}");
+                    Console.Error.WriteLine($"PAWNS     noloot {search.Time:F1}s {search.Label} actor={actor} tosses: {string.Join(" ", near)}");
+                }
+                continue;
+            }
+
+            uint nearest = 0;
+            var nearestDistance = 450f;
+            foreach (var pawn in _pawnToPlayerState.Keys)
+            {
+                if (PositionOf(pawn, search.Time) is not { } at)
+                {
+                    continue;
+                }
+                var d = loot.Min(l => Distance(at, l));
+                if (d < nearestDistance)
+                {
+                    nearestDistance = d;
+                    nearest = pawn;
+                }
+            }
+            if (nearest == 0)
+            {
+                noPawn++;
+                continue;
+            }
+            ok++;
+            if (Debug == "1")
+            {
+                Console.Error.WriteLine($"DBG anonymous {search.Time,7:F1}s {search.Label} nearest pawn {nearest} at {nearestDistance / 100:F1} m");
+            }
+            _searches[i] = search with { SearcherPawn = nearest };
+            _lastOpener[search.ActorKey] = nearest;
+        }
+        if (Environment.GetEnvironmentVariable("CHESTCOUNTER_DEBUG") == "pawns")
+        {
+            Console.Error.WriteLine($"PAWNS anonymous: resolved={ok} noActor={noActor} noLoot={noLoot} noPawnNear={noPawn} tosses={_tosses.Count} withOwner={_tosses.Count(t => t.Owner != null)}");
         }
     }
 

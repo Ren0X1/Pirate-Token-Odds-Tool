@@ -135,6 +135,12 @@ public static class GuiPage
         ["hudColorHelp"] = L.T("Lignes, textes et jeton du HUD, et la couleur d'accent de cette fenêtre.", "Lines, text and token of the HUD, and the accent color of this window.", "Líneas, textos y token del HUD, y el color de acento de esta ventana."),
         ["anim"] = L.T("Animations du HUD", "HUD animations", "Animaciones del HUD"),
         ["animHelp"] = L.T("Scintillement du phosphore, balayage et petit glitch de temps en temps. Désactivées : image fixe, aucun calcul.", "Phosphor flicker, a scan sweep and a small glitch now and then. Off: a still picture, nothing computed.", "Parpadeo de fósforo, barrido de escaneo y un pequeño glitch de vez en cuando. Desactivadas: imagen fija, sin ningún cálculo."),
+        ["cMil"] = L.T("Vert militaire", "Military green", "Verde militar"),
+        ["cLime"] = L.T("Vert citron", "Lime green", "Verde lima"),
+        ["cAmber"] = L.T("Ambre", "Amber", "Ámbar"),
+        ["cCyan"] = L.T("Cyan", "Cyan", "Cian"),
+        ["cRed"] = L.T("Rouge", "Red", "Rojo"),
+        ["cWhite"] = L.T("Blanc", "White", "Blanco"),
         ["screen"] = L.T("Écran", "Screen", "Pantalla"),
         ["chestsShort"] = L.T("coffres", "chests", "cofres"),
     };
@@ -416,8 +422,8 @@ public static class GuiPage
             <section><h2>${esc(T.obs)}</h2><div class="card"><span class="path">${esc(S.paths.overlay)}</span><p class="note">${esc(T.obsSteps)}</p>
             <div class="actions"><button class="b main" onclick="copyObs()">${esc(copied?T.copied:T.copy)}</button><button class="b" onclick="window.open('/overlay?t='+TOKEN,'_blank')">${esc(T.preview)}</button></div></div></section>`;
         }
-        const HUDCOLORS=[['#5AFF96','Verde militar'],['#B6FF3B','Verde lima'],['#FFC440','Ámbar'],['#4CE0FF','Cian'],['#FF5A5A','Rojo'],['#F0F4FA','Blanco']];
-        function colors(cur){return `<div class="swatches">${HUDCOLORS.map(c=>`<button type="button" class="swatch ${c[0]===cur?'on':''}" style="--c:${c[0]}" title="${esc(c[1])}" aria-label="${esc(c[1])}" onclick="api('overlayColor','${c[0]}')"></button>`).join('')}<input type="color" value="${esc(cur.toLowerCase())}" aria-label="Color" onchange="api('overlayColor',this.value)"></div>`}
+        const HUDCOLORS=[['#5AFF96','cMil'],['#B6FF3B','cLime'],['#FFC440','cAmber'],['#4CE0FF','cCyan'],['#FF5A5A','cRed'],['#F0F4FA','cWhite']];
+        function colors(cur){return `<div class="swatches">${HUDCOLORS.map(c=>`<button type="button" class="swatch ${c[0]===cur?'on':''}" style="--c:${c[0]}" title="${esc(S.txt[c[1]])}" aria-label="${esc(S.txt[c[1]])}" onclick="api('overlayColor','${c[0]}')"></button>`).join('')}<input type="color" value="${esc(cur.toLowerCase())}" aria-label="Color" onchange="api('overlayColor',this.value)"></div>`}
         function settings(T){
           const s=S.settings;
           return `<div class="card flat">${row(esc(T.language),'',sel('language',s.language,s.languages))}

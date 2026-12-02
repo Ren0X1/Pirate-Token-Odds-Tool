@@ -11,7 +11,7 @@
     <PublishReferencesDocumentationFiles>false</PublishReferencesDocumentationFiles>
     <AssemblyName>PirateShopTracker</AssemblyName>
     <RootNamespace>ChestCounter</RootNamespace>
-    <Version>2.0.1</Version>
+    <Version>2.0.2</Version>
     <InvariantGlobalization>false</InvariantGlobalization>
     <!-- Single-file publish: the parser discovers its types by reflection, so no trimming. -->
     <PublishTrimmed>false</PublishTrimmed>
@@ -31,6 +31,8 @@
     <EmbeddedResource Include="Assets\PirataOne-latin.woff2" LogicalName="PirataOne.woff2" />
     <!-- Pirate Shop Access token (picture from assets/treasures/token.webp), shown on the home tab, the report and the overlay. -->
     <EmbeddedResource Include="Assets\token.png" LogicalName="token.png" />
+    <!-- Russian texts, keyed by the English ones (see Ru.cs). -->
+    <EmbeddedResource Include="Assets\ru.json" LogicalName="ru.json" />
     <!-- What's new of this version: shown once after an update, and used as the GitHub release text (build.yml). -->
     <EmbeddedResource Include="..\..\RELEASE_NOTES.md" LogicalName="ReleaseNotes.md" />
     <!-- Treasure hunt data (weeks, prize ids, odds, Treasure Hours, notices): replaced at runtime by a newer copy from the repository. -->

@@ -15,7 +15,7 @@ public sealed record UpdateInfo(Version Version, string Tag, string AssetUrl, lo
 /// </summary>
 public static class ReleaseNotes
 {
-    private static readonly Dictionary<string, string> SectionTitle = new() { ["en"] = "English", ["fr"] = "Français", ["es"] = "Español" };
+    private static readonly Dictionary<string, string> SectionTitle = new() { ["en"] = "English", ["fr"] = "Français", ["es"] = "Español", ["ru"] = "Русский" };
 
     /// <summary>RELEASE_NOTES.md of this version, built into the exe (also the text of its GitHub release).</summary>
     public static string? Embedded { get; } = LoadEmbedded();

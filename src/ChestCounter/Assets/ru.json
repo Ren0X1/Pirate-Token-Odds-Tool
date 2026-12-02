@@ -1,0 +1,476 @@
+{
+ "exact": {
+  "unknown mode": "неизвестный режим",
+  "Home": "Главная",
+  "Report": "Отчёт",
+  "Overlay": "Оверлей",
+  "Settings": "Настройки",
+  "Help": "Помощь",
+  "Chests in total": "Всего сундуков",
+  "opened or destroyed by you": "открыто или разбито вами",
+  "{0} of them added by hand": "из них {0} добавлено вручную",
+  "Session": "Сессия",
+  "Last match": "Последний матч",
+  "Squad total": "Всего у отряда",
+  "you + {0} by your teammates": "вы + {0} от ваших напарников",
+  "inaccurate": "неточно",
+  "Counted in YOUR replays: a chest a teammate opens more than 150 m away from you is not in them, and nothing is recorded once you leave the match. The real squad total is higher.": "Считается по ВАШИМ повторам: сундук, который напарник открыл дальше 150 м от вас, в них не попадает, и после вашего выхода из матча ничего не записывается. Настоящий итог отряда выше.",
+  "Treasures": "Сокровища",
+  "matches": "матчей",
+  "{0} per match": "{0} за матч",
+  "Open the report": "Открыть отчёт",
+  "Show the overlay": "Показать оверлей",
+  "Hide the overlay": "Скрыть оверлей",
+  "Lock the overlay": "Заблокировать оверлей",
+  "Unlock to move it": "Разблокировать, чтобы переместить",
+  "Activity": "Активность",
+  "Nothing yet.": "Пока ничего.",
+  "Analyzing your replays…": "Анализ ваших повторов…",
+  "What's new in {0}": "Что нового в {0}",
+  "New version {0} available": "Доступна новая версия {0}",
+  "Install": "Установить",
+  "Check for updates": "Проверить обновления",
+  "Welcome!": "Добро пожаловать!",
+  "First turn on replays in Fortnite: Settings → Game → Replays → Record Replays. Then keep the counter open: each match is counted a few seconds after it ends. Chests opened before? The pencil of \"Chests in total\" adds them.": "Сначала включите повторы в Fortnite: Настройки → Игра → Повторы → Записывать повторы. Затем держите счётчик открытым: каждый матч засчитывается через несколько секунд после окончания. Открывали сундуки раньше? Их можно добавить карандашом у «Всего сундуков».",
+  "OK": "OK",
+  "More info": "Подробнее",
+  "Minimize": "Свернуть",
+  "Maximize": "Развернуть",
+  "Restore down": "Восстановить",
+  "Close": "Закрыть",
+  "Keep the counter open": "Не закрывать счётчик",
+  "Fortnite is closed: the counter, opened with Fortnite, is about to close by itself.": "Fortnite закрыт: счётчик, открытый вместе с Fortnite, сейчас закроется сам.",
+  "Your first settings (you find them at any time in Settings):": "Ваши первые настройки (их всегда можно найти в «Настройках»):",
+  "Let's go!": "Поехали!",
+  "In-game overlay": "Оверлей в игре",
+  "Small always-on-top window: your Pirate Shop chance, your chests and the match in progress (Fortnite in \"Windowed Fullscreen\"). Ctrl+Shift+O: show / hide, Ctrl+Shift+L: lock.": "Небольшое окно поверх всех окон: ваш шанс на пиратский магазин, ваши сундуки и текущий матч (Fortnite в режиме «Оконный полноэкранный»). Ctrl+Shift+O: показать / скрыть, Ctrl+Shift+L: заблокировать.",
+  "Style": "Стиль",
+  "HUD (figures only, blends into the game)": "HUD (только цифры, вписан в игру)",
+  "Compact card": "Компактная карточка",
+  "Size": "Размер",
+  "Opacity": "Непрозрачность",
+  "Show the squad total": "Показывать итог отряда",
+  "Your chests + your teammates', on the home tab and the report.": "Ваши сундуки + сундуки напарников, на главной и в отчёте.",
+  "Overlay for OBS (stream)": "Оверлей для OBS (стрим)",
+  "In OBS: Sources → + → Browser, tick \"Local file\", pick this file. Width 300, height 170 (280 × 150 for the card). To have it on the stream only, turn the in-game overlay off: the page keeps being updated.": "В OBS: Источники → + → Браузер, отметьте «Локальный файл», выберите этот файл. Ширина 300, высота 170 (280 × 150 для карточки). Чтобы он был только на стриме, выключите оверлей в игре: страница продолжит обновляться.",
+  "Copy the path": "Скопировать путь",
+  "Copied!": "Скопировано!",
+  "Preview": "Предпросмотр",
+  "Language": "Язык",
+  "Minimize to the notification area": "Сворачивать в область уведомлений",
+  "Yes: minimizing the window puts it next to the clock, at the bottom right of the taskbar (chest icon, sometimes behind the small ^ arrow). No: it stays in the taskbar like a normal window. Either way, the counter keeps counting.": "Да: свёрнутое окно уходит к часам, в правый нижний угол панели задач (значок сундука, иногда за маленькой стрелкой ^). Нет: остаётся на панели задач как обычное окно. В обоих случаях счётчик продолжает считать.",
+  "The close button puts the window next to the clock: it keeps counting. Right click its icon → Close to stop it.": "Кнопка закрытия убирает окно к часам: счёт продолжается. Правый клик по его значку → «Закрыть», чтобы остановить.",
+  "Open with Fortnite": "Открывать вместе с Fortnite",
+  "A tiny invisible process waits for Fortnite and opens the counter, which closes afterwards.": "Крошечный невидимый процесс ждёт запуска Fortnite и открывает счётчик, который потом закрывается сам.",
+  "Updates": "Обновления",
+  "Offered": "Предлагать",
+  "Installed automatically": "Устанавливать автоматически",
+  "Off": "Выключены",
+  "Account (profile)": "Аккаунт (профиль)",
+  "Replays folder": "Папка повторов",
+  "Not found: Fortnite creates it with the first recorded match.": "Не найдена: Fortnite создаёт её с первым записанным матчем.",
+  "Save": "Сохранить",
+  "Edit my number of chests": "Изменить число сундуков",
+  "Chests added by hand": "Сундуки, добавленные вручную",
+  "The chests opened before using the counter. A negative number removes some, 0 clears it.": "Сундуки, открытые до использования счётчика. Отрицательное число вычитает, 0 обнуляет.",
+  "Or estimate from your matches": "Или оценить по вашим матчам",
+  "Number of Battle Royale matches this season, in Fortnite: Career → Stats.": "Число матчей «Королевской битвы» в этом сезоне, в Fortnite: Карьера → Статистика.",
+  "Matches played": "Сыграно матчей",
+  "Compute": "Рассчитать",
+  "Add {0} chests": "Добавить {0} сундуков",
+  "At least {0} counted matches are needed for a reliable average.": "Для надёжного среднего нужно не меньше {0} засчитанных матчей.",
+  "Nothing to add: your counted matches already cover that number.": "Нечего добавлять: засчитанные матчи уже покрывают это число.",
+  "Open the data folder": "Открыть папку данных",
+  "Open the error log": "Открыть журнал ошибок",
+  "Report a problem (GitHub)": "Сообщить о проблеме (GitHub)",
+  "Project page (GitHub)": "Страница проекта (GitHub)",
+  "The counter reads the replays Fortnite saves and counts your chests a few seconds after each match (the season's Battle Royale only). Keep it open while you play: you can minimize the window, it keeps counting.": "Счётчик читает повторы, которые сохраняет Fortnite, и считает ваши сундуки через несколько секунд после каждого матча (только «Королевская битва» сезона). Держите его открытым во время игры: окно можно свернуть, счёт продолжается.",
+  "Uninstall Pirate Shop Tracker": "Удалить Pirate Shop Tracker",
+  "Keep my history and settings": "Сохранить мою историю и настройки",
+  "Delete everything": "Удалить всё",
+  "Uninstall now? The counter closes and PirateShopTracker.exe is deleted.": "Удалить сейчас? Счётчик закроется, а PirateShopTracker.exe будет удалён.",
+  "Quit the counter": "Выйти из счётчика",
+  "Stop the counter? Matches played afterwards are only counted when it is opened again.": "Остановить счётчик? Матчи, сыгранные после этого, засчитаются только при следующем запуске.",
+  "The counter is stopped. You can close this window.": "Счётчик остановлен. Это окно можно закрыть.",
+  "The counter does not answer (closed?). Start PirateShopTracker.exe again.": "Счётчик не отвечает (закрыт?). Запустите PirateShopTracker.exe снова.",
+  "Closing this window does not stop the counter.": "Закрытие этого окна не останавливает счётчик.",
+  "Pirate Shop Access": "Доступ в пиратский магазин",
+  "chance of having already got it with your {0} chests": "шанс, что вы уже получили его за свои {0} сундуков",
+  "1 in {0} per chest": "1 из {0} за сундук",
+  "Next milestone {0} · {1} chests to go": "Следующая цель {0} · ещё {1} сундуков",
+  "50% at {0} chests": "50% на {0} сундуках",
+  "{0} this match ({1} chests)": "{0} в этом матче ({1} сундуков)",
+  "goal: one chance in two": "цель: один шанс из двух",
+  "Every chest always has the same odds (1 in {0}). What grows with every chest is the chance of having obtained it at least once: 1 − (1 − 1/{0})^chests.": "У каждого сундука всегда один и тот же шанс (1 из {0}). С каждым сундуком растёт шанс получить его хотя бы раз: 1 − (1 − 1/{0})^сундуки.",
+  "Fighter jet HUD": "HUD истребителя",
+  "Position": "Позиция",
+  "Anchored, it stays in place (center: above the crosshair, never on it). Free: unlock it and drag it with the mouse.": "Привязанный, он стоит на месте (центр: над прицелом, никогда на нём). Свободный: разблокируйте и перетащите мышью.",
+  "Free (drag it)": "Свободно (перетащить)",
+  "Top left corner": "Левый верхний угол",
+  "Top center": "Сверху по центру",
+  "Top right corner": "Правый верхний угол",
+  "Center (head-up)": "Центр (head-up)",
+  "Bottom left corner": "Левый нижний угол",
+  "Bottom right corner": "Правый нижний угол",
+  "HUD color": "Цвет HUD",
+  "Lines, text and token of the HUD, and the accent color of this window.": "Линии, текст и жетон HUD, а также акцентный цвет этого окна.",
+  "HUD animations": "Анимации HUD",
+  "Phosphor flicker, a scan sweep and a small glitch now and then. Off: a still picture, nothing computed.": "Мерцание люминофора, сканирующая полоса и иногда небольшой глитч. Выключены: неподвижная картинка, никаких вычислений.",
+  "Screen": "Экран",
+  "chests": "сундуков",
+  "English": "Русский",
+  "destroyed": "разбит",
+  "Chests": "Сундуки",
+  "Overlay unlocked: hold the left mouse button to move it, click the padlock to lock it again.": "Оверлей разблокирован: зажмите левую кнопку мыши, чтобы переместить, нажмите на замок, чтобы снова заблокировать.",
+  "Overlay hidden: Ctrl+Shift+O (anywhere) to show it again.": "Оверлей скрыт: Ctrl+Shift+O (откуда угодно), чтобы показать снова.",
+  "Overlay hidden: \"Show the overlay\" in the counter to show it again.": "Оверлей скрыт: «Показать оверлей» в счётчике, чтобы показать снова.",
+  "PIRATE SHOP": "ПИРАТСКИЙ МАГАЗИН",
+  "Live": "В эфире",
+  "In a match": "В матче",
+  "Last": "Последний",
+  "LIVE": "ЭФИР",
+  "IN MATCH": "В МАТЧЕ",
+  "LST": "ПОСЛ",
+  "last match": "последний матч",
+  "avg.": "ср.",
+  "current match": "текущий матч",
+  "● LIVE": "● В ЭФИРЕ",
+  "in progress": "идёт",
+  "● MATCH IN PROGRESS": "● ИДЁТ МАТЧ",
+  "Squad": "Отряд",
+  "Unknown account": "Неизвестный аккаунт",
+  "Unexpected error: ": "Непредвиденная ошибка: ",
+  "Press any key to close.": "Нажмите любую клавишу, чтобы закрыть.",
+  "Pirate Shop Tracker is already open: look in the taskbar or next to the clock.": "Pirate Shop Tracker уже открыт: поищите на панели задач или рядом с часами.",
+  "New analysis version: the replays still on disk will be analyzed again (no duplicates).": "Новая версия анализа: повторы, ещё лежащие на диске, будут проанализированы заново (без дублей).",
+  "The old version (ChestTracker.exe) is still open: close it, otherwise both count at the same time.": "Старая версия (ChestTracker.exe) ещё открыта: закройте её, иначе обе будут считать одновременно.",
+  "No replay yet: that is expected if you have not played since replays were turned on.": "Повторов пока нет: это нормально, если вы не играли с тех пор, как включили повторы.",
+  "The replays folder does not exist yet: Fortnite creates it with the first recorded match.": "Папки повторов ещё нет: Fortnite создаёт её с первым записанным матчем.",
+  "Check in Fortnite: Settings → Game → Replays → Record Replays.": "Проверьте в Fortnite: Настройки → Игра → Повторы → Записывать повторы.",
+  "Close Pirate Shop Tracker?\n\nYour next matches will only be counted when it is opened again.": "Закрыть Pirate Shop Tracker?\n\nСледующие матчи засчитаются, только когда он будет снова открыт.",
+  "Open": "Открыть",
+  "Close Pirate Shop Tracker": "Закрыть Pirate Shop Tracker",
+  "Still running: it keeps counting here, next to the clock (sometimes behind the small ^ arrow). Click to open it, right click → Close to stop it.": "Продолжает работать: считает здесь, рядом с часами (иногда за маленькой стрелкой ^). Клик — открыть, правый клик → «Закрыть» — остановить.",
+  "Open with Fortnite: not possible here, run the counter from PirateShopTracker.exe.": "Открывать вместе с Fortnite: здесь невозможно, запустите счётчик из PirateShopTracker.exe.",
+  "Checking GitHub for a new version…": "Проверка новой версии на GitHub…",
+  "GitHub cannot be reached right now (no connection?): try again later.": "GitHub сейчас недоступен (нет соединения?): попробуйте позже.",
+  "Update installed: restarting the counter…": "Обновление установлено: перезапуск счётчика…",
+  "Several Fortnite accounts recorded replays on this PC: each one has its own profile. Choose yours at the top of the window, next to the name.": "На этом ПК записывали повторы несколько аккаунтов Fortnite: у каждого свой профиль. Выберите свой вверху окна, рядом с именем.",
+  "Fortnite has been open for 40 minutes and no replay was recorded. If you played matches, check in Fortnite  Settings → Game → Replays → Record Replays.": "Fortnite открыт уже 40 минут, а ни одного повтора не записано. Если вы играли матчи, проверьте в Fortnite: Настройки → Игра → Повторы → Записывать повторы.",
+  "Match in progress": "Идёт матч",
+  "Counting the chests…": "Подсчёт сундуков…",
+  "Replays folder not found": "Папка повторов не найдена",
+  "Waiting for a match": "Ожидание матча",
+  "main": "основной",
+  "unknown player": "неизвестный игрок",
+  "Golden chest reward": "Награда золотого сундука",
+  "Ranked": "Рейтинговый",
+  "Zero Build": "Без строительства",
+  "Solo": "Соло",
+  "Duos": "Дуэты",
+  "Trios": "Трио",
+  "Squads": "Отряды",
+  "unknown placement": "место неизвестно",
+  "Victory Royale!": "Королевская победа!",
+  "time and source unknown": "время и источник неизвестны",
+  "at": "в",
+  "around": "около",
+  "likely": "вероятно",
+  "squad total": "итог отряда",
+  "matches analyzed": "проанализировано матчей",
+  "chests per match": "сундуков за матч",
+  "best match": "лучший матч",
+  "treasures found": "найдено сокровищ",
+  "Chests per day": "Сундуки по дням",
+  "ddd d MMM": "ddd d MMM",
+  ": ": ": ",
+  "d MMM": "d MMM",
+  "best day": "лучший день",
+  "today": "сегодня",
+  "By chest type": "По типу сундука",
+  "(not in the total)": "(не входит в итог)",
+  "Where your treasures come from": "Откуда ваши сокровища",
+  "No treasure yet.": "Сокровищ пока нет.",
+  "low reliability": "низкая надёжность",
+  "Why do some treasures have a name and others not? A major treasure (outfit, pickaxe, track, loading screen, vehicle, Pirate Shop Access) comes out of a golden chest that carries its exact id: it is named for sure (★★), as long as that chest is in your replay, that is within about 150 m of you. A gizmo is named when it shows up in your hands. Otherwise the replay only says that a treasure was received, not which one: \"Treasure (unknown type)\". That is always the case for a treasure found by a teammate far from you.": "Почему у одних сокровищ есть название, а у других нет? Крупное сокровище (экипировка, кирка, трек, экран загрузки, транспорт, доступ в пиратский магазин) выпадает из золотого сундука с его точным идентификатором: оно названо наверняка (★★), если этот сундук есть в вашем повторе, то есть примерно в 150 м от вас. Гаджет называется, когда он появляется у вас в руках. В остальных случаях повтор говорит только, что сокровище получено, но не какое: «Сокровище (тип неизвестен)». Так всегда бывает с сокровищем, найденным напарником далеко от вас.",
+  "Treasures found": "Найденные сокровища",
+  "Match": "Матч",
+  "Treasure": "Сокровище",
+  "Obtained at": "Получено в",
+  "Source": "Источник",
+  "By": "Кем",
+  "chest out of your sight": "сундук вне поля зрения",
+  "you": "вы",
+  "a teammate": "напарник",
+  "Latest matches": "Последние матчи",
+  "Date": "Дата",
+  "Mode": "Режим",
+  "Placement": "Место",
+  "<footer>Counts the chests you opened or destroyed yourself, from your replays, analyzed after each match. Ammo boxes and food boxes are not counted. ★★ = golden treasure hunt chest, detected for sure. ★ = treasure received from one of your own chests (exact moment), named when the item can be identified. The team icon marks a treasure found by a teammate (estimate: deduced from the treasures you receive without opening a chest, as the treasure hunt shares them with the whole team); it is not in your totals. The squad total adds the chests opened or destroyed by your teammates, counted the same way in your replays; a chest opened more than 150 m away from you can be missing, as the replay does not record it.</footer>": "<footer>Считает сундуки, которые вы сами открыли или разбили, по вашим повторам, анализируемым после каждого матча. Ящики с патронами и с едой не считаются. ★★ = золотой сундук охоты за сокровищами, определён наверняка. ★ = сокровище из одного из ваших сундуков (точный момент), названо, когда предмет можно определить. Значок команды отмечает сокровище, найденное напарником (оценка: выводится из сокровищ, полученных вами без открытия сундука, так как охота за сокровищами делит их на всю команду); оно не входит в ваши итоги. Итог отряда добавляет сундуки, открытые или разбитые напарниками, посчитанные так же по вашим повторам; сундук, открытый дальше 150 м от вас, может отсутствовать, так как повтор его не записывает.</footer>",
+  "{0} of {1}": "{0} из {1}",
+  "Show 20 more": "Показать ещё 20",
+  "Show all": "Показать все",
+  "Show less": "Свернуть",
+  "Your chances": "Ваши шансы",
+  "obtained": "получено",
+  "Per chest": "За сундук",
+  "At least one": "Хотя бы один",
+  "On average": "В среднем",
+  "changes every week": "меняется каждую неделю",
+  "seen in your replays": "замечено в ваших повторах",
+  "Tick what you already obtained: it is saved in this browser only. A treasure from a golden chest is ticked by itself when the counter recognizes it. Apart from gizmos, the same treasure cannot be obtained twice. Images: fortnite.bot, downloaded once by the counter and kept in its data folder.": "Отметьте то, что уже получили: это сохраняется только в этом браузере. Сокровище из золотого сундука отмечается само, когда счётчик его узнаёт. Кроме гаджетов, одно и то же сокровище нельзя получить дважды. Изображения: fortnite.bot, загружаются счётчиком один раз и хранятся в его папке данных.",
+  "Your collection": "Ваша коллекция",
+  "All season": "Весь сезон",
+  "MMM d HH:mm": "d MMM HH:mm",
+  "Week": "Неделя",
+  "this week": "на этой неделе",
+  "Prizes not revealed yet: they will come with an update of the counter.": "Награды ещё не раскрыты: они появятся с обновлением счётчика.",
+  "Treasure Hour live now, until {0}": "Час сокровищ идёт сейчас, до {0}",
+  "Next Treasure Hour: {0}": "Следующий Час сокровищ: {0}",
+  "expected, not announced yet": "ожидается, ещё не объявлен",
+  "1 in {0} per chest during the Treasure Hour": "1 из {0} за сундук во время Часа сокровищ",
+  " · one chance in two within {0} more chests at this rate": " · один шанс из двух ещё за {0} сундуков в этом темпе",
+  "A golden chest is sent to every player within about 150 m, with the treasure and the player who opened it: these were seen in your replays. A player farther away from you is not in them.": "Золотой сундук отправляется всем игрокам примерно в 150 м, с сокровищем и игроком, который его открыл: эти были замечены в ваших повторах. Игрока дальше от вас в них нет.",
+  "They got it in your matches": "Его получили в ваших матчах",
+  "experimental": "экспериментально",
+  "None yet: when a player within 150 m of you gets the Pirate Shop Access or a gold outfit, they show up here with the match, their name and the moment.": "Пока никого: когда игрок в 150 м от вас получает доступ в пиратский магазин или золотую экипировку, он появляется здесь с матчем, именем и моментом.",
+  "Player": "Игрок",
+  "Time": "Время",
+  "Why is this number low? It comes from YOUR replays. Fortnite only records what happens within about 150 m of you: a chest a teammate opens farther away is not in it and cannot be counted. Nothing either once you leave the match (eliminated, back to the lobby). The more you loot together, the closer it gets. The chests that are counted are counted with the same rules as yours.": "Почему это число маленькое? Оно берётся из ВАШИХ повторов. Fortnite записывает только то, что происходит примерно в 150 м от вас: сундук, который напарник открыл дальше, туда не попадает и не может быть посчитан. И ничего после вашего выхода из матча (устранение, возврат в лобби). Чем больше вы лутаетесь вместе, тем ближе к правде. Засчитанные сундуки считаются по тем же правилам, что и ваши.",
+  "Fortnite did not record what your vehicle destroyed in this replay: chest loot was seen along your drive with no chest recorded, so those chests cannot be counted. Turn off \"Record High Quality Replays\" in Fortnite (Settings → Game → Replays), then restart the game.": "Fortnite не записал, что разрушил ваш транспорт в этом повторе: вдоль вашего пути замечен лут из сундуков без записанного сундука, поэтому эти сундуки посчитать нельзя. Выключите «Записывать повторы высокого качества» в Fortnite (Настройки → Игра → Повторы) и перезапустите игру.",
+  "Other profiles on this PC: ": "Другие профили на этом ПК: ",
+  "\"Switch profile\" in the counter": "«Сменить профиль» в счётчике",
+  "date;mode;player;placement;players;chests;teammate_chests;ammo_boxes;treasures;file": "date;mode;player;placement;players;chests;teammate_chests;ammo_boxes;treasures;file",
+  "Analyzing replays": "Анализ повторов",
+  "incomplete replay (Fortnite closed during the match): this match cannot be counted": "неполный повтор (Fortnite закрыли во время матча): этот матч засчитать нельзя",
+  "match already counted (same match, renamed file)": "матч уже засчитан (тот же матч, переименованный файл)",
+  "Skipped": "Пропущен",
+  "unknown account": "неизвестный аккаунт",
+  "analysis took too long": "анализ занял слишком много времени",
+  "Match of": "Матч от",
+  "Treasure obtained: ": "Получено сокровище: ",
+  "Gold Outfit": "Золотая экипировка",
+  "Vehicle & Decal": "Транспорт и наклейка",
+  "Pickaxe or Back Bling": "Кирка или украшение на спину",
+  "Jam Track": "Музыкальный трек",
+  "Loading Screen": "Экран загрузки",
+  "Gizmo (any)": "Гаджет (любой)",
+  "update only possible from PirateShopTracker.exe": "обновление возможно только из PirateShopTracker.exe",
+  "incomplete download": "загрузка не завершена",
+  "the downloaded file is not an exe": "скачанный файл — не exe",
+  "wrong SHA-256 checksum": "неверная контрольная сумма SHA-256",
+  "Military green": "Военный зелёный",
+  "Lime green": "Лаймовый",
+  "Amber": "Янтарный",
+  "Cyan": "Голубой",
+  "Red": "Красный",
+  "White": "Белый",
+  "Pirate Shop Tracker\n\nOptions:\n  --lang <fr|en|es|ru>   language of the tool (French, English, Spanish or Russian)\n  --demos <folder>    replays folder (default %LOCALAPPDATA%\\FortniteGame\\Saved\\Demos)\n  --data <folder>     data folder (default %APPDATA%\\PirateShopTracker)\n  --once              analyze the finished replays, then quit\n  --reset-config      ask the setup questions again\n  --overlay-preview <file.png>   save previews of the overlay, then quit": "Pirate Shop Tracker\n\nПараметры:\n  --lang <fr|en|es|ru>   язык программы (французский, английский, испанский или русский)\n  --demos <папка>     папка повторов (по умолчанию %LOCALAPPDATA%\\FortniteGame\\Saved\\Demos)\n  --data <папка>      папка данных (по умолчанию %APPDATA%\\PirateShopTracker)\n  --once              проанализировать завершённые повторы и выйти\n  --reset-config      заново задать вопросы настройки\n  --overlay-preview <файл.png>   сохранить превью оверлея и выйти"
+ },
+ "templates": [
+  [
+   "Every chest always has the same odds (for example 1 in 1,562,500 for the gold outfit): they do not grow from one chest to the next. What grows is the chance of having obtained the item at least once over all your {0} chests (those added by hand included): 1 − (1 − 1/X)^N. Chests opened during a Treasure Hour (Saturday 19:00-21:00 and Sunday 02:00-04:00 UTC) count with their boosted odds ({1} of yours). Chests opened before the treasure hunt did not give these treasures. Odds published by Epic Games, times from fortnite.bot.",
+   "У каждого сундука всегда один и тот же шанс (например, 1 из 1 562 500 для золотой экипировки): он не растёт от сундука к сундуку. Растёт шанс получить предмет хотя бы раз за все ваши {0} сундуков (включая добавленные вручную): 1 − (1 − 1/X)^N. Сундуки, открытые во время Часа сокровищ (суббота 19:00–21:00 и воскресенье 02:00–04:00 UTC), считаются с повышенным шансом ({1} из ваших). Сундуки, открытые до охоты за сокровищами, эти сокровища не давали. Шансы опубликованы Epic Games, время — по данным fortnite.bot."
+  ],
+  [
+   "<div class=\"loading\"><div class=\"spin\"></div><div class=\"grow\"><b>Analyzing your replays… {0} / {1}</b><div class=\"pbar\"><i style=\"width:{2}%\"></i></div><span class=\"muted\">This page updates by itself: the numbers below grow as the replays are read.</span></div></div>",
+   "<div class=\"loading\"><div class=\"spin\"></div><div class=\"grow\"><b>Анализ ваших повторов… {0} / {1}</b><div class=\"pbar\"><i style=\"width:{2}%\"></i></div><span class=\"muted\">Эта страница обновляется сама: числа ниже растут по мере чтения повторов.</span></div></div>"
+  ],
+  [
+   "   ⚠ Fortnite did not record what your vehicle destroyed in this replay (loot of {0} chests with no chest recorded): they cannot be counted. See the help tab.",
+   "   ⚠ Fortnite не записал, что разрушил ваш транспорт в этом повторе (лут из {0} сундуков без записанного сундука): их посчитать нельзя. См. вкладку «Помощь»."
+  ],
+  [
+   "    {0} skipped: modes other than the season's Battle Royale (OG, Creative, limited-time modes…), matches already counted or incomplete replays.",
+   "    {0} пропущено: режимы кроме «Королевской битвы» сезона (OG, Творческий режим, временные режимы…), уже засчитанные матчи или неполные повторы."
+  ],
+  [
+   "<b>{0} obtained other than from a chest.</b> Low reliability: most likely a mistake in the way the replays are analyzed.",
+   "<b>{0} получено не из сундука.</b> Низкая надёжность: скорее всего, ошибка при анализе повторов."
+  ],
+  [
+   "   Match played on the account {0}: the counter now shows its profile (\"Switch profile\" on the home tab to go back to {1}).",
+   "   Матч сыгран на аккаунте {0}: счётчик теперь показывает его профиль («Сменить профиль» на главной, чтобы вернуться к {1})."
+  ],
+  [
+   "   Match played on another account ({0}): it counts for its own profile. Profile shown: {1} (\"Switch profile\" in the menu).",
+   "   Матч сыгран на другом аккаунте ({0}): он засчитывается в его собственный профиль. Показан профиль: {1} («Сменить профиль» в меню)."
+  ],
+  [
+   "   ⚑ Obtained other than from a chest ({0}): low reliability, probably an analysis mistake",
+   "   ⚑ Получено не из сундука ({0}): низкая надёжность, вероятно, ошибка анализа"
+  ],
+  [
+   "({0} − {1} already counted) × {2} chests on average = {3} chests (replaces the previous addition)",
+   "({0} − {1} уже засчитано) × {2} сундуков в среднем = {3} сундуков (заменяет предыдущее добавление)"
+  ],
+  [
+   "[{0}] Match in progress in another mode (map {1}): it will not be counted.",
+   "[{0}] Идёт матч в другом режиме (карта {1}): он не будет засчитан."
+  ],
+  [
+   "   Details in {0}. Usually caused by a Fortnite update: report it at {1}",
+   "   Подробности в {0}. Обычно причина — обновление Fortnite: сообщите об этом на {1}"
+  ],
+  [
+   "[{0}] Match in progress… (its chests will be counted at the end)",
+   "[{0}] Идёт матч… (его сундуки посчитаются в конце)"
+  ],
+  [
+   "New version {0} available: what's new is shown on the home tab.",
+   "Доступна новая версия {0}: что нового — на главной вкладке."
+  ],
+  [
+   "Overlay locked: the mouse goes through it. {0} to unlock it.",
+   "Оверлей заблокирован: мышь проходит сквозь него. {0}, чтобы разблокировать."
+  ],
+  [
+   "chance of having had it at least once with your {0} chests",
+   "шанс получить его хотя бы раз за ваши {0} сундуков"
+  ],
+  [
+   "opened or destroyed by you · {0} since the tool started",
+   "открыто или разбито вами · {0} с запуска программы"
+  ],
+  [
+   "1 in {0} per chest · one chance in two at about {1} chests",
+   "1 из {0} за сундук · один шанс из двух примерно на {1} сундуках"
+  ],
+  [
+   "   + {0} found by the team (estimate, see the report)",
+   "   + {0} найдено командой (оценка, см. отчёт)"
+  ],
+  [
+   "of which {0} destroyed (broken instead of opened)",
+   "из них {0} разбито (сломано вместо открытия)"
+  ],
+  [
+   "Fortnite is closed: the counter closes in {0} s",
+   "Fortnite закрыт: счётчик закроется через {0} с"
+  ],
+  [
+   "[{0}] Match over: analyzing the replay ({1} MB)…",
+   "[{0}] Матч окончен: анализ повтора ({1} МБ)…"
+  ],
+  [
+   "Matches: {0}   |   Chests: {1}   |   Treasures: {2}",
+   "Матчей: {0}   |   Сундуков: {1}   |   Сокровищ: {2}"
+  ],
+  [
+   "You already have the latest version ({0}).",
+   "У вас уже последняя версия ({0})."
+  ],
+  [
+   "Unreadable file ({0}), backup copy: {1}",
+   "Файл не читается ({0}), резервная копия: {1}"
+  ],
+  [
+   "not on the season's map ({0}, map {1})",
+   "не на карте сезона ({0}, карта {1})"
+  ],
+  [
+   "not the regular Battle Royale ({0})",
+   "не обычная «Королевская битва» ({0})"
+  ],
+  [
+   "Open this file in your browser: {0}",
+   "Откройте этот файл в браузере: {0}"
+  ],
+  [
+   "Also show the team (+{0}, estimate)",
+   "Показывать и команду (+{0}, оценка)"
+  ],
+  [
+   "You can download it manually: {0}",
+   "Можно скачать вручную: {0}"
+  ],
+  [
+   "   Cannot read this replay: {0}",
+   "   Не удаётся прочитать этот повтор: {0}"
+  ],
+  [
+   "    {0} unreadable replay(s):",
+   "    {0} нечитаемых повторов:"
+  ],
+  [
+   "Cannot write the report: {0}",
+   "Не удаётся записать отчёт: {0}"
+  ],
+  [
+   "you + {0} by your teammates",
+   "вы + {0} от ваших напарников"
+  ],
+  [
+   "+{0} by the team (estimate)",
+   "+{0} от команды (оценка)"
+  ],
+  [
+   "   |   Average: {0} / match",
+   "   |   В среднем: {0} / матч"
+  ],
+  [
+   "Updated {0} · auto refresh",
+   "Обновлено {0} · автообновление"
+  ],
+  [
+   "Error while watching: {0}",
+   "Ошибка при отслеживании: {0}"
+  ],
+  [
+   "{0} of them added by hand",
+   "из них {0} добавлено вручную"
+  ],
+  [
+   "Overlay unavailable: {0}",
+   "Оверлей недоступен: {0}"
+  ],
+  [
+   "Downloading version {0}…",
+   "Загрузка версии {0}…"
+  ],
+  [
+   "[{0}] Analyzing {1} ({2} MB)…",
+   "[{0}] Анализ {1} ({2} МБ)…"
+  ],
+  [
+   "Match in progress: {0}",
+   "Идёт матч: {0}"
+  ],
+  [
+   "Capture failed: {0}",
+   "Не удалось сделать снимок: {0}"
+  ],
+  [
+   "custom match ({0})",
+   "пользовательский матч ({0})"
+  ],
+  [
+   "Update failed: {0}",
+   "Не удалось обновить: {0}"
+  ],
+  [
+   "1 every {0} chests",
+   "1 на каждые {0} сундуков"
+  ],
+  [
+   "not counted: {0}",
+   "не засчитан: {0}"
+  ],
+  [
+   " ({0} destroyed)",
+   " ({0} разбито)"
+  ],
+  [
+   "  Report: {0}",
+   "  Отчёт: {0}"
+  ],
+  [
+   "Preview: {0}",
+   "Превью: {0}"
+  ],
+  [
+   " ({0} to go)",
+   " (ещё {0})"
+  ]
+ ]
+}
